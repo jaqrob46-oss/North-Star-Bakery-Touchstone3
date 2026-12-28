@@ -1,12 +1,7 @@
 # North Star Bakery
 
-Responsive HTML and CSS website from Touchstone Task 2, updated for Touchstone 3.
+Responsive four-page bakery website for Touchstone 4. The Products page includes a preorder list and a saved favorite. The Contact page restores the list and validates request details.
 
-Open `index.html` directly or run a local preview from this folder:
+Run locally from this folder with `python -m http.server 8000`, then open `http://localhost:8000/`.
 
-```sh
-python -m http.server 8000
-```
-
-Then visit http://localhost:8000/. All pages use `styles.css` and the local `assets` folder.
-The contact form demonstrates browser validation. A server-side form handler would be needed to receive requests.
+The project stores only product selections and quantities in localStorage. The form is a demonstration and does not send or confirm real orders. A production site would require a secure server-side handler.

@@ -144,3 +144,14 @@ footer {
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto; }
 }
+
+.preorder-builder { margin-top: 1.5rem; }
+.builder-controls, .builder-actions { display: flex; flex-wrap: wrap; gap: 1rem; align-items: end; }
+.builder-controls p { margin: 0; }
+.field-error { display: block; color: #8b1d16; font-weight: bold; }
+.field-error:empty { display: none; }
+[aria-invalid="true"] { border: 2px solid #8b1d16; }
+.storage-note { padding: .75rem; border-left: 4px solid #6b3e26; background: #fff8f0; }
+#preorder-list li { margin-bottom: .5rem; }
+#preorder-list button { margin-left: .5rem; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid #6b3e26; outline-offset: 3px; }

@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Products | North Star Bakery</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <header>
@@ -41,6 +42,28 @@
       <p><a href="contact.html">Request availability and pricing</a></p>
     </section>
     </div>
+
+    <section class="preorder-builder" aria-labelledby="builder-title">
+      <h2 id="builder-title">Build a preorder list</h2>
+      <p>Choose a bakery item and quantity. Save a favorite for your next visit or bring your list to the contact form.</p>
+      <div class="builder-controls">
+        <p><label for="product-choice">Bakery item</label>
+          <select id="product-choice"></select></p>
+        <p><label for="quantity">Quantity</label>
+          <input id="quantity" type="number" min="1" max="20" value="1"></p>
+      </div>
+      <p id="product-description"></p>
+      <div class="builder-actions">
+        <button type="button" id="add-item">Add to preorder</button>
+        <button type="button" id="save-favorite">Save favorite</button>
+      </div>
+      <p id="builder-status" role="status" aria-live="polite"></p>
+      <p id="restore-status" class="storage-note" hidden></p>
+      <h3>Your preorder list</h3>
+      <ul id="preorder-list"></ul>
+      <p id="preorder-total"></p>
+      <p><a href="contact.html">Continue to contact form</a></p>
+    </section>
   </main>
   <footer>
     <p>North Star Bakery | Neighborhood baking, made fresh.</p>
